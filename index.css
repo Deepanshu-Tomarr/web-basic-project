@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Lucida Sans", "Gill Sans", Arial, sans-serif;
+  background: #EBEBEB;
+  color: #1E1E1E;
+  line-height: 1.6;
+}
+
+/* Main container */
+.container {
+  width: min(100% - 50px, 1100px);
+  margin: 40px auto;
+}
+
+/* Hero section */
+.hero {
+  background: #1E1E1E;
+  color: #FFFFFF;
+  padding: 70px 45px;
+  border-radius: 18px;
+  margin-bottom: 35px;
+  border-bottom: 12px solid #FFCC00;
+}
+
+.badge {
+  display: inline-block;
+  background: #FFFF00;
+  color: #1E1E1E;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+/* Title - 70pt */
+.hero h1 {
+  font-size: 70pt;
+  line-height: 1.05;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #FFFFFF;
+}
+
+/* Hero body text - 18pt */
+.hero p {
+  max-width: 800px;
+  color: #FFFFFF;
+  font-size: 18pt;
+}
+
+/* Tips section */
+.tips {
+  display: grid;
+  gap: 20px;
+}
+
+/* Individual cards */
+.tip-card {
+  display: flex;
+  gap: 25px;
+  background: #FFFFFF;
+  padding: 30px;
+  border-radius: 15px;
+  border-left: 10px solid #FFCC00;
+  box-shadow: 0 4px 12px rgba(30, 30, 30, 0.12);
+  transition: 0.25s ease;
+}
+
+.tip-card:hover {
+  transform: translateY(-4px);
+  background: #FFFF00;
+  box-shadow: 0 8px 18px rgba(30, 30, 30, 0.18);
+}
+
+/* Number */
+.number {
+  min-width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFCC00;
+  color: #1E1E1E;
+  border-radius: 50%;
+  font-size: 18pt;
+  font-weight: bold;
+}
+
+/* Subheading - 38pt */
+.tip-card h2 {
+  font-size: 38pt;
+  line-height: 1.15;
+  margin-bottom: 12px;
+  color: #1E1E1E;
+}
+
+/* Body text - 18pt */
+.tip-card p {
+  color: #1E1E1E;
+  font-size: 18pt;
+}
+
+/* Footer */
+footer {
+  background: #BEBEB9;
+  color: #1E1E1E;
+  text-align: center;
+  margin-top: 35px;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+footer strong {
+  font-size: 18pt;
+  color: #1E1E1E;
+}
+
+footer p {
+  margin-top: 8px;
+  font-size: 18pt;
+  color: #1E1E1E;
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+  .hero h1 {
+    font-size: 50pt;
+  }
+
+  .tip-card h2 {
+    font-size: 30pt;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: calc(100% - 24px);
+    margin: 20px auto;
+  }
+
+  .hero {
+    padding: 40px 25px;
+  }
+
+  .hero h1 {
+    font-size: 40pt;
+  }
+
+  .hero p,
+  .tip-card p,
+  footer p,
+  footer strong {
+    font-size: 18pt;
+  }
+
+  .tip-card {
+    padding: 22px;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  .tip-card h2 {
+    font-size: 28pt;
+  }
+
+  .number {
+    width: 55px;
+    min-width: 55px;
+    height: 55px;
+  }
+}
